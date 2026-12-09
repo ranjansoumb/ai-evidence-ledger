@@ -1,0 +1,1 @@
+{"transaction_id":"tx-001","identity":"synthetic-user-123","model":"demo-model","model_version":"v1","prompt_template_version":"p2","retrieval_ids":["doc-7"],"data_classification":"internal","policy_decision":"allow","safety_decision":"pass","input_tokens":100,"output_tokens":30,"evaluation_result":"pass","incident_id":null}
